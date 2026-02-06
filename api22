@@ -1,0 +1,14 @@
+{
+  "user": {
+    "id": 123,
+    "name": "Alex Johnson",
+    "email": "alex@example.com",
+    "isActive": true,
+    "roles": ["admin", "editor"],
+    "profile": {
+      "age": 29,
+      "country": "USA"
+    }
+  },
+  "createdAt": "2026-02-06T10:30:00Z"
+}
